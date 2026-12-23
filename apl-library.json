@@ -1,0 +1,20 @@
+{
+  "name": "memnos_sdk",
+  "package": "memnos-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة memnos_sdk للغة APL",
+  "description": "مكتبة memnos_sdk للغة APL. كلمات عربية للغة APL تلف حزمة memnos_sdk.",
+  "entry": "memnos_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "memnos-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "memnos_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-memnos_sdk"
+}
