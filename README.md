@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة memnos_sdk للغة APL
 
 مكتبة memnos_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `memnos_sdk`.
